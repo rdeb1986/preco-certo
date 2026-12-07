@@ -1,5 +1,5 @@
 // Guarda a "casca" do app para abrir rápido. Os preços sempre vêm da internet.
-const VERSAO = 'v2';
+const VERSAO = 'v3';
 const ARQUIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSAO).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting()));

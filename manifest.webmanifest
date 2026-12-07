@@ -1,6 +1,6 @@
 {
-  "name": "Preço Certo",
-  "short_name": "Preço Certo",
+  "name": "Luna Preço Certo",
+  "short_name": "Luna Preço",
   "description": "Compare preços e promoções de supermercados de Americana e Santa Bárbara d'Oeste",
   "start_url": "./",
   "scope": "./",

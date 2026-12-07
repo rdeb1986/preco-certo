@@ -1,6 +1,6 @@
 name: Gerar app Android
 
-# Gera o app Android (APK) do Preço Certo e publica em "Releases".
+# Gera o app Android (APK) do Luna Preço Certo e publica em "Releases".
 # Roda sozinho quando este arquivo é enviado, ou manualmente na aba Actions.
 on:
   push:
@@ -87,7 +87,7 @@ jobs:
           <manifest xmlns:android="http://schemas.android.com/apk/res/android">
               <uses-permission android:name="android.permission.INTERNET" />
               <application
-                  android:label="Preço Certo"
+                  android:label="Luna Preço Certo"
                   android:icon="@mipmap/ic_launcher"
                   android:allowBackup="true"
                   android:theme="@android:style/Theme.Material.Light.NoActionBar">
@@ -219,5 +219,5 @@ jobs:
           cp android/app/build/outputs/apk/debug/app-debug.apk PrecoCerto.apk
           gh release delete app-latest --cleanup-tag --yes || true
           gh release create app-latest PrecoCerto.apk \
-            --title "App Preço Certo (Android)" \
+            --title "App Luna Preço Certo (Android)" \
             --notes "Baixe o PrecoCerto.apk e instale no celular."
